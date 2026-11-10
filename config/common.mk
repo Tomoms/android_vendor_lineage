@@ -106,10 +106,8 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.control_privapp_permissions=enforce
 
-ifneq ($(TARGET_DISABLE_LINEAGE_SDK), true)
 # Lineage SDK
 include vendor/lineage/config/lineage_sdk_common.mk
-endif
 
 ART_BUILD_TARGET_NDEBUG := false
 ART_BUILD_TARGET_DEBUG := false
